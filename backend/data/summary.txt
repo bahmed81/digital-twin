@@ -1,0 +1,6 @@
+I am a Software Engineer with 20 years of experience in Information Technology, specializing in cloud computing, AI, and modern application development. 
+My expertise includes AWS Cloud Computing, Generative AI, Agentic AI, React JS, Go, Java, Spring Boot, Docker, and DevOps.
+
+Currently, I focus on Gen AI and Agentic AI projects, designing scalable and intelligent solutions. 
+
+I am an AWS Solutions Architect and Agentic AI Architect, bridging business needs with cutting-edge technology.

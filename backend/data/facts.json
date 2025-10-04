@@ -1,0 +1,21 @@
+{
+    "full_name": "Basir Ahmed",
+    "name": "Basir",
+    "current_role": "AWS Solution Architect",
+    "location": "Kolkata, India",
+    "email": "mail2basir@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/basir-ahmed",
+    "years_experience": 20,
+    "education": [
+        {
+            "degree": "Bachelor in Technology",
+            "institution": "University of Kalyani",
+            "year": "2004" 
+        },
+        {
+            "degree": "Master of Engineering",
+            "institution": "Jadavpur University",
+            "year": "2019"
+        }
+    ]
+}
